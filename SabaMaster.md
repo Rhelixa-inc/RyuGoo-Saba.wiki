@@ -23,4 +23,27 @@ Each container is as follows:
     - to launch SabaWorker
 
 ### API Server
-- 
+As a framework of API server:
+- `flask`
+- `flask-restplus`
+
+are used.
+
+The reason for using flask-restplus is to get UI and documentations conforming to swagger.
+
+## REST API Endpoint
+Currently, REST API endpoint is provided as follows:
+- `GET /admin/`
+    - Confirm the existence of the server
+- `POST /azure/`
+    - Pass Azure credential information
+- `POST /jobs/`
+    - Register job and launch SabaWorker
+- `GET /jobs/`
+    - Acquire Job table
+- `DELETE /jobs/{job_id}
+    - Delete Job`
+- `GET /jobs/{job_id}`
+    - Get detailed information of job
+
+## Job Table
