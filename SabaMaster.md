@@ -1,4 +1,3 @@
-# SabaMaster
 Saba Master is a job handler that provides REST API endpoint and launches SabaWorker with ansible.
 
 The start of the Saba Master itself is as follows:
