@@ -8,4 +8,4 @@ Welcome to the RyuGoo-Saba wiki!
 
 [SabaWorker](https://github.com/Rhelixa-inc/RyuGoo-Saba/wiki/SabaWorker)
 
-[FutureWork](https://github.com/Rhelixa-inc/RyuGoo-Saba/wiki/Future-Work)
+[Limitation and Future Work](https://github.com/Rhelixa-inc/RyuGoo-Saba/wiki/Limitation-and-Future-Work)
