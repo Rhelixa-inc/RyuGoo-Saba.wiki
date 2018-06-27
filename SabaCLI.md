@@ -24,7 +24,7 @@ $ docker-compose -f ./RyuGoo-Saba/SabaCLI/docker-compose.CLI.yml exec cli bash
 $ saba
 ```
 
-## Constitution
+## Implimentation
 It manages one docker-container with docker-compose.
 
 As contained in docker-container:
