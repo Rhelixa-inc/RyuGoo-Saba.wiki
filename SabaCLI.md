@@ -1,4 +1,3 @@
-# SabaCLI
 SabaCLI is command line tools and provides the following subcommand:
 - start
     - Start the SabaMaster VM
