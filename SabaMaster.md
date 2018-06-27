@@ -45,5 +45,3 @@ Currently, REST API endpoint is provided as follows:
     - Delete Job`
 - `GET /jobs/{job_id}`
     - Get detailed information of job
-
-## Job Table
